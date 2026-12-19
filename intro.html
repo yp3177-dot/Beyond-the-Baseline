@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gender Pay Disparities in Tennis</title>
+  <link rel="stylesheet" href="style1.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>Gender Pay Disparities in Professional Tennis</h1>
+    <p>Exploring inequality in professional tennis</p>
+
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="intro.html" aria-current="page">Home</a></li>
+        <li><a href="causes.html">Causes</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+        <li>
+  <button id="mode-button" type="button"
+          aria-label="Toggle dark mode">
+    <svg id="mode-icon" width="24" height="24"
+         viewBox="0 0 24 24" fill="currentColor">
+      <path d="M21 12.8A9 9 0 0 1 11.2 3
+               A9 9 0 1 0 21 12.8Z"/>
+    </svg>
+  </button>
+</li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Introduction</h2>
+      <p>
+        Tennis is often perceived as a pioneer of gender pay
+        equality. However, notable gender disparities in
+        prize money still persist across many tennis events.
+      </p>
+    </section>
+
+    <section class="fact-box">
+  <h2>Did You Know?</h2>
+
+  <p id="tennis-fact">
+    All four Grand Slam tournaments offer equal prize money
+    to male and female players.
+  </p>
+
+  <button id="fact-button" type="button">
+    Next Fact
+  </button>
+</section>
+
+    <div class="content-grid">
+      <section>
+        <h2>Historical Progress Toward Equal Pay</h2>
+
+        <p>
+          Currently, all four of the Grand Slams
+          (Wimbledon, French Open, Australian Open, US Open)
+          offer the same prize money for WTA and ATP players.
+          In addition, some of the 1000-level tournaments
+          have also equalized the pay gap, such as Indian
+          Wells and Miami Open.
+        </p>
+
+        <p>
+          The movement toward equal pay in tennis can be
+          traced back to 1972, when Billie Jean King, a
+          leading activist for gender equality in professional
+          tennis, won the US Open. She received $10,000 in
+          prize money compared to the $25,000 received by
+          Nastase, the ATP winner (Barajas).
+        </p>
+
+        <figure>
+            <img
+              src="images/bjk.jpg"
+              srcset="images/bjk.jpg 1x, images/bjk-2x.jpg 2x"
+              width="600"
+              height="400"
+              alt="Billie Jean King, a pioneer of gender equality in professional tennis">
+        <figcaption>
+              Billie Jean King
+        </figcaption>
+        </figure>
+
+        <p>
+          Thus, King demanded equal prize money, which took
+          effect at the US Open in 1973, with all the other
+          Grand Slams having followed suit by 2007 (King).
+        </p>
+
+        <p>
+          However, the gender pay gap in tournaments such
+          as the Italian Open in Rome and the National Bank
+          Open in Toronto demonstrates that there is still
+          work to be done to achieve full equality.
+        </p>
+      </section>
+
+      <section>
+        <h2>What Does the Data Show?</h2>
+
+        <p>
+          The tournaments with the least disparities were
+          Indian Wells (100%) and Madrid Open (97.7%),
+          which are both 1000-level tournaments.
+        </p>
+
+        <p>
+          The tournaments with the greatest disparities
+          were Nottingham Open (43.75%) and Auckland Open
+          (40%). Washington Open, which is a 500-level
+          tournament, was also amongst the tournaments
+          with the greatest disparities (43.9%).
+        </p>
+
+        <p>
+          These findings imply a positive relationship
+          between the ratio of WTA to ATP prize money
+          and tournament level. As tournament level
+          increases, the ratio of WTA to ATP prize
+          money also increases.
+        </p>
+
+        <figure>
+          <img
+             src="images/wta-to-atp.png"
+            srcset="images/wta-to-atp.png 1x,
+            images/wta-to-atp-2x.png 2x"
+            width="600"
+            height="400"
+             alt="Scatter plot comparing WTA-to-ATP prize money ratios across tournament levels">
+          <figcaption>
+            WTA-to-ATP prize money ratios by tournament
+            level, based on 2024 research data.
+          </figcaption>
+        </figure>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>Research and website by Lily Pan</p>
+  </footer>
+</body>
+</html>
